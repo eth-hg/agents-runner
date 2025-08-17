@@ -1,0 +1,26 @@
+{
+    "name": "agents-runner",
+    "module": "index.ts",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "start": "bun run main.ts",
+        "dev": "bun --watch main.ts",
+        "test": "bun run main.ts --test",
+        "tournament": "NODE_ENV=production bun run main.ts",
+        "old": "bun run index.ts",
+        "old-dev": "bun --watch index.ts"
+    },
+    "dependencies": {
+        "@coinbase/agentkit": "latest",
+        "@google/generative-ai": "^0.24.1",
+        "dotenv": "^16.4.5",
+        "viem": "latest"
+    },
+    "devDependencies": {
+        "@types/bun": "latest"
+    },
+    "peerDependencies": {
+        "typescript": "^5"
+    }
+}
